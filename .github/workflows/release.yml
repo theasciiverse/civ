@@ -1,3 +1,4 @@
+# Asciiverse release workflow (tag *-av.* or run by hand with a tag)
 # Builds civ's terminal edition for the Asciiverse catalog: one archive per
 # target, civ-<target>.tar.gz (.zip on Windows), plus SHA256SUMS, attached to
 # a GitHub release. Runs on our tags (*-av.*), or by hand: for a tag to
