@@ -62,4 +62,3 @@ a few finer things in pixels. Here the same calls fill terminal cells.
 - `asciiverse/package.sh`: the archive (the program, `music/`, licenses).
 - `asciiverse/record-preview.sh`: the catalog preview, from a game under way
   (`preview-save.json.gz`).
-- `asciiverse/catalog/`: drafts of the catalog entry and the store page.
