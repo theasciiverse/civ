@@ -11,8 +11,10 @@ a whole game of empire drawn in text: cities, wonders, governments, ships,
 aircraft, diplomats, up to six computer rivals, and music for each of
 fourteen peoples.
 
-This is the Asciiverse edition: the browser game's own scripts as one native
-program for the terminal. Install and start it with
+This is the Asciiverse edition, a fork of
+[Elefante entrerriano's original](https://github.com/elefante-entrerriano/elefante-entrerriano.github.io/tree/main/civ):
+the browser game's own scripts as one native program for the terminal. You
+can [play the original in your browser](https://elefante-entrerriano.github.io/civ/). Install and start it with
 [av](https://asciiverse.sh).
 
 To build it (a C compiler, make and python3):
